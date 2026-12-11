@@ -18,6 +18,7 @@
 
 #include QMK_KEYBOARD_H
 #include "keymap_japanese.h"
+#include "sendstring_japanese.h"
 #include "generated_strings.h"
 #include "print.h"
 
